@@ -1,0 +1,40 @@
+# Android / Gradle build output
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+*.log
+
+# Development signing keystore.
+# This file must never be committed: it is the certificate that signs every build installed for
+# development and testing. Losing it means no new build can be installed over an existing one
+# (INSTALL_FAILED_UPDATE_INCOMPATIBLE). Back it up to a private, encrypted location instead of a
+# repository. See the "Signing" section of DEVELOPMENT_STATUS.md.
+app/signing/*.keystore
+app/signing/*.jks
+
+# Signing credentials
+*.jks
+*.keystore
+
+# Environment and secret configuration
+.env
+.env.*
+!.env.example
+secrets.properties
+key.properties
+
+# Private credentials
+*.pem
+*.p12
+*.pfx
+
+# Local IDE and OS files
+.DS_Store
+Thumbs.dbapp/src/main/assets/maps/coimbatore-osm-z10-16.mbtiles
+app/src/main/assets/maps/*.mbtiles
+offline_maps/*.mbtiles

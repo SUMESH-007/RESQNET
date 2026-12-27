@@ -1,0 +1,458 @@
+{
+  "file": "offline_maps\\coimbatore-osm-z10-16.mbtiles",
+  "checks": {
+    "sqlite_header": true,
+    "size_within_limit": true,
+    "has_tiles_and_metadata_tables": true,
+    "required_metadata": true,
+    "format_png": true,
+    "complete_marker": true,
+    "tms_scheme": true,
+    "attribution_odbl": true,
+    "valid_bounds": true,
+    "valid_zoom": true,
+    "tile_count_within_limit": true,
+    "zoom_grid_valid": true,
+    "complete_tile_coverage": true,
+    "all_declared_zooms_present": true,
+    "all_tiles_valid_images": true,
+    "representative_locations_have_tiles": true,
+    "no_errors": true
+  },
+  "representative_locations": [
+    {
+      "name": "Coimbatore city centre (Gandhipuram)",
+      "lat": 11.017,
+      "lon": 76.967,
+      "inside_bounds": true,
+      "z16": {
+        "exists": true,
+        "tile": [
+          46779,
+          30749
+        ],
+        "tms_row": 34786,
+        "bytes": 96015,
+        "valid_image": true,
+        "non_background_pixels": 64683,
+        "colors": 7014
+      },
+      "z14": {
+        "exists": true,
+        "tile": [
+          11694,
+          7687
+        ],
+        "tms_row": 8696,
+        "bytes": 120782,
+        "valid_image": true,
+        "non_background_pixels": 61332,
+        "colors": 10824
+      }
+    },
+    {
+      "name": "R.S. Puram",
+      "lat": 11.006,
+      "lon": 76.949,
+      "inside_bounds": true,
+      "z16": {
+        "exists": true,
+        "tile": [
+          46776,
+          30751
+        ],
+        "tms_row": 34784,
+        "bytes": 66606,
+        "valid_image": true,
+        "non_background_pixels": 47198,
+        "colors": 4682
+      },
+      "z14": {
+        "exists": true,
+        "tile": [
+          11694,
+          7687
+        ],
+        "tms_row": 8696,
+        "bytes": 120782,
+        "valid_image": true,
+        "non_background_pixels": 61332,
+        "colors": 10824
+      }
+    },
+    {
+      "name": "Peelamedu",
+      "lat": 11.026,
+      "lon": 77.005,
+      "inside_bounds": true,
+      "z16": {
+        "exists": true,
+        "tile": [
+          46786,
+          30748
+        ],
+        "tms_row": 34787,
+        "bytes": 70788,
+        "valid_image": true,
+        "non_background_pixels": 54166,
+        "colors": 4439
+      },
+      "z14": {
+        "exists": true,
+        "tile": [
+          11696,
+          7687
+        ],
+        "tms_row": 8696,
+        "bytes": 111322,
+        "valid_image": true,
+        "non_background_pixels": 55835,
+        "colors": 7019
+      }
+    },
+    {
+      "name": "Ukkadam lake",
+      "lat": 10.992,
+      "lon": 76.9555,
+      "inside_bounds": true,
+      "z16": {
+        "exists": true,
+        "tile": [
+          46777,
+          30754
+        ],
+        "tms_row": 34781,
+        "bytes": 56966,
+        "valid_image": true,
+        "non_background_pixels": 45715,
+        "colors": 4879
+      },
+      "z14": {
+        "exists": true,
+        "tile": [
+          11694,
+          7688
+        ],
+        "tms_row": 8695,
+        "bytes": 115745,
+        "valid_image": true,
+        "non_background_pixels": 61127,
+        "colors": 10793
+      }
+    },
+    {
+      "name": "Coimbatore International Airport",
+      "lat": 11.03,
+      "lon": 77.04,
+      "inside_bounds": true,
+      "z16": {
+        "exists": true,
+        "tile": [
+          46792,
+          30747
+        ],
+        "tms_row": 34788,
+        "bytes": 44273,
+        "valid_image": true,
+        "non_background_pixels": 63647,
+        "colors": 2667
+      },
+      "z14": {
+        "exists": true,
+        "tile": [
+          11698,
+          7686
+        ],
+        "tms_row": 8697,
+        "bytes": 80604,
+        "valid_image": true,
+        "non_background_pixels": 48381,
+        "colors": 6377
+      }
+    },
+    {
+      "name": "Perur",
+      "lat": 10.976,
+      "lon": 76.923,
+      "inside_bounds": true,
+      "z16": {
+        "exists": true,
+        "tile": [
+          46771,
+          30757
+        ],
+        "tms_row": 34778,
+        "bytes": 10826,
+        "valid_image": true,
+        "non_background_pixels": 18287,
+        "colors": 693
+      },
+      "z14": {
+        "exists": true,
+        "tile": [
+          11692,
+          7689
+        ],
+        "tms_row": 8694,
+        "bytes": 59358,
+        "valid_image": true,
+        "non_background_pixels": 32623,
+        "colors": 4144
+      }
+    },
+    {
+      "name": "Thudiyalur",
+      "lat": 11.08,
+      "lon": 76.944,
+      "inside_bounds": true,
+      "z16": {
+        "exists": true,
+        "tile": [
+          46775,
+          30738
+        ],
+        "tms_row": 34797,
+        "bytes": 49161,
+        "valid_image": true,
+        "non_background_pixels": 44755,
+        "colors": 2268
+      },
+      "z14": {
+        "exists": true,
+        "tile": [
+          11693,
+          7684
+        ],
+        "tms_row": 8699,
+        "bytes": 90698,
+        "valid_image": true,
+        "non_background_pixels": 52414,
+        "colors": 4689
+      }
+    },
+    {
+      "name": "Madukkarai",
+      "lat": 10.9,
+      "lon": 77.005,
+      "inside_bounds": true,
+      "z16": {
+        "exists": true,
+        "tile": [
+          46786,
+          30771
+        ],
+        "tms_row": 34764,
+        "bytes": 19331,
+        "valid_image": true,
+        "non_background_pixels": 12888,
+        "colors": 618
+      },
+      "z14": {
+        "exists": true,
+        "tile": [
+          11696,
+          7692
+        ],
+        "tms_row": 8691,
+        "bytes": 79645,
+        "valid_image": true,
+        "non_background_pixels": 41802,
+        "colors": 4410
+      }
+    },
+    {
+      "name": "Annur",
+      "lat": 11.12,
+      "lon": 77.15,
+      "inside_bounds": true,
+      "z16": {
+        "exists": true,
+        "tile": [
+          46812,
+          30730
+        ],
+        "tms_row": 34805,
+        "bytes": 5658,
+        "valid_image": true,
+        "non_background_pixels": 5396,
+        "colors": 303
+      },
+      "z14": {
+        "exists": true,
+        "tile": [
+          11703,
+          7682
+        ],
+        "tms_row": 8701,
+        "bytes": 53154,
+        "valid_image": true,
+        "non_background_pixels": 27940,
+        "colors": 2557
+      }
+    },
+    {
+      "name": "Marudhamalai",
+      "lat": 11.05,
+      "lon": 76.87,
+      "inside_bounds": true,
+      "z16": {
+        "exists": true,
+        "tile": [
+          46761,
+          30743
+        ],
+        "tms_row": 34792,
+        "bytes": 2494,
+        "valid_image": true,
+        "non_background_pixels": 58482,
+        "colors": 239
+      },
+      "z14": {
+        "exists": true,
+        "tile": [
+          11690,
+          7685
+        ],
+        "tms_row": 8698,
+        "bytes": 26486,
+        "valid_image": true,
+        "non_background_pixels": 39446,
+        "colors": 928
+      }
+    }
+  ],
+  "size_bytes": 144736256,
+  "size_mb": 138.03,
+  "sha256": "068bb3d392116304e4c5c44131e0d0ac7dc6dda3228ca3417d839953a13bf7f8",
+  "metadata": {
+    "name": "Coimbatore OSM (z10-16)",
+    "format": "png",
+    "type": "baselayer",
+    "version": "1.0",
+    "description": "Coimbatore, Tamil Nadu, India - OpenStreetMap raster map for RESQNET. Roads, buildings, parks, water, railways, schools, hospitals and place names. Data (c) OpenStreetMap contributors, ODbL 1.0.",
+    "attribution": "(c) OpenStreetMap contributors",
+    "license": "Open Database License (ODbL) 1.0",
+    "bounds": "76.800000,10.880000,77.200000,11.180000",
+    "center": "76.9558,11.0168,12",
+    "minzoom": "10",
+    "maxzoom": "16",
+    "scheme": "tms",
+    "resqnet_complete": "1",
+    "source": "OpenStreetMap data (ODbL 1.0); Tamil Nadu extract"
+  },
+  "bounds": {
+    "west": 76.8,
+    "south": 10.88,
+    "east": 77.2,
+    "north": 11.18
+  },
+  "min_zoom": 10,
+  "max_zoom": 16,
+  "tile_count": 5645,
+  "zoom_stats": {
+    "10": {
+      "tiles": 4,
+      "expected_tiles_for_declared_bounds": 4,
+      "columns": [
+        730,
+        731
+      ],
+      "tile_rows_tms": [
+        543,
+        544
+      ],
+      "complete": true,
+      "tms_bounds_match": true
+    },
+    "11": {
+      "tiles": 12,
+      "expected_tiles_for_declared_bounds": 12,
+      "columns": [
+        1460,
+        1463
+      ],
+      "tile_rows_tms": [
+        1086,
+        1088
+      ],
+      "complete": true,
+      "tms_bounds_match": true
+    },
+    "12": {
+      "tiles": 30,
+      "expected_tiles_for_declared_bounds": 30,
+      "columns": [
+        2921,
+        2926
+      ],
+      "tile_rows_tms": [
+        2172,
+        2176
+      ],
+      "complete": true,
+      "tms_bounds_match": true
+    },
+    "13": {
+      "tiles": 80,
+      "expected_tiles_for_declared_bounds": 80,
+      "columns": [
+        5843,
+        5852
+      ],
+      "tile_rows_tms": [
+        4345,
+        4352
+      ],
+      "complete": true,
+      "tms_bounds_match": true
+    },
+    "14": {
+      "tiles": 285,
+      "expected_tiles_for_declared_bounds": 285,
+      "columns": [
+        11687,
+        11705
+      ],
+      "tile_rows_tms": [
+        8690,
+        8704
+      ],
+      "complete": true,
+      "tms_bounds_match": true
+    },
+    "15": {
+      "tiles": 1073,
+      "expected_tiles_for_declared_bounds": 1073,
+      "columns": [
+        23374,
+        23410
+      ],
+      "tile_rows_tms": [
+        17380,
+        17408
+      ],
+      "complete": true,
+      "tms_bounds_match": true
+    },
+    "16": {
+      "tiles": 4161,
+      "expected_tiles_for_declared_bounds": 4161,
+      "columns": [
+        46749,
+        46821
+      ],
+      "tile_rows_tms": [
+        34760,
+        34816
+      ],
+      "complete": true,
+      "tms_bounds_match": true
+    }
+  },
+  "decoded_all_tiles": 5645,
+  "decode_seconds": 25.4,
+  "bad_images": 0,
+  "preview": "offline_maps/coimbatore-preview.png",
+  "errors": [],
+  "status": "PASS"
+}

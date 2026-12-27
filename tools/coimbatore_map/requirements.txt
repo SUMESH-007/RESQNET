@@ -1,0 +1,4 @@
+osmium==4.4.0
+shapely==2.2.0
+mercantile==1.2.1
+Pillow>=10.0

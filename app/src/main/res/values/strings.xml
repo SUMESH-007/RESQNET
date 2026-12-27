@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RESQNET</string>
+    <string name="app_tagline">Communication Without Boundaries</string>
+    <string name="mesh_channel_name">Mesh network</string>
+    <string name="mesh_channel_desc">Keeps the offline mesh running in the background</string>
+    <string name="sos_channel_name">Emergency SOS alerts</string>
+    <string name="sos_channel_desc">Incoming SOS alerts from nearby RESQNET devices</string>
+    <string name="sos_emergency_channel_name">SOS emergency alerts</string>
+    <string name="sos_emergency_channel_desc">Red SOS emergency alert with vibration and bundled alert sound for a new emergency</string>
+    <string name="sos_view_emergency">View Emergency</string>
+    <string name="messages_channel_name">Messages and rescue updates</string>
+    <string name="messages_channel_desc">Offline messages, rescue assignments and status changes</string>
+    <string name="mesh_running_title">RESQNET mesh active</string>
+    <string name="mesh_running_text">Scanning for nearby devices</string>
+    <string name="sos_tracking_channel_name">SOS location tracking</string>
+    <string name="sos_tracking_channel_desc">Keeps the position of your active SOS up to date while the app is in the background.</string>
+</resources>

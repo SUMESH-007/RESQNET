@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "interview-arena",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "interview-arena",
+      "database_id": "74dfdd2d-28b2-4186-9b3b-d33234cdf3c8",
+      "migrations_dir": "db/migrations"
+    }
+  ],
+  "vars": {
+    "ENVIRONMENT": "development",
+    "PAYMENTS_ENABLED": "false",
+    // Dev-only subscription bypass: hard-disabled here; even if this were ever
+    // set to "true", the Worker refuses it unless ENVIRONMENT=development, and
+    // release:check blocks deploying "true" alongside ENVIRONMENT=production.
+    "DEV_OPEN_ACCESS": "false"
+  },
+  "observability": { "enabled": true }
+}

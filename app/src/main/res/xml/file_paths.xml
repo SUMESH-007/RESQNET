@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Only finished map pack files are shared, never the app's databases or preferences. -->
+    <external-files-path name="map_packs" path="map_packs/" />
+    <files-path name="map_packs_internal" path="map_packs/" />
+</paths>

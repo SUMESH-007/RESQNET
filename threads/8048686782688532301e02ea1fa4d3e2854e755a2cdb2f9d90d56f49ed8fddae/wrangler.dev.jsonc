@@ -1,0 +1,38 @@
+{
+  // Isolated development deployment: a *separate* Worker (`interview-arena-dev`)
+  // bound to a *separate* D1 database (`interview-arena-dev`). It exists so a test
+  // account can use the whole app without a Play purchase, while the production
+  // Worker in wrangler.jsonc keeps enforcing subscriptions for everyone.
+  //
+  // Deploy with:  npx wrangler deploy -c wrangler.dev.jsonc
+  // Migrate with: npx wrangler d1 migrations apply interview-arena-dev --remote -c wrangler.dev.jsonc
+  //
+  // Never reuse the production database_id or name here: the release check
+  // (scripts/release-check.mjs) fails if the two configs collide.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "interview-arena-dev",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "interview-arena-dev",
+      "database_id": "d702f89f-29a2-4876-8f77-0482b35b6301",
+      "migrations_dir": "db/migrations"
+    }
+  ],
+  "vars": {
+    "ENVIRONMENT": "development",
+    "PAYMENTS_ENABLED": "false",
+    // Development-only subscription bypass. It still requires an authenticated
+    // session on this Worker plus a match in the server-side DEV_TEST_ACCOUNTS
+    // secret; every other account gets the normal 402.
+    "DEV_OPEN_ACCESS": "true"
+  },
+  "observability": { "enabled": true }
+}

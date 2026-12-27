@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Overrides the main app_name for the dev flavor only, so both apps are distinguishable in the
+         launcher and in the recents list. -->
+    <string name="app_name">RESQNET Dev</string>
+</resources>

@@ -1,0 +1,47 @@
+{
+  "name": "interview-arena",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.worker.json --noEmit && vite build",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.worker.json --noEmit",
+    "worker:dev": "wrangler dev --port 8787",
+    "preview": "npm run build && wrangler dev --port 8787",
+    "db:migrate": "wrangler d1 migrations apply DB --local",
+    "db:seed": "wrangler d1 execute DB --local --file=./db/seed.sql",
+    "db:reset": "wrangler d1 execute DB --local --file=./db/reset.sql && npm run db:migrate && npm run db:seed",
+    "test:unit": "vitest run",
+    "test:api": "node tests/api.test.mjs",
+    "release:check": "node scripts/release-check.mjs",
+    "release:check:prod": "node scripts/release-check.mjs --production",
+    "demo:seed": "node scripts/demo-account.mjs",
+    "mobile:install": "npm --prefix mobile install",
+    "mobile:typecheck": "npm --prefix mobile run typecheck",
+    "mobile:test": "npm --prefix mobile run test:unit",
+    "mobile:check-api": "npm --prefix mobile run check:api",
+    "mobile:start": "npm --prefix mobile start",
+    "mobile:android": "npm --prefix mobile run android"
+  },
+  "dependencies": {
+    "hono": "^4.6.14",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.1.1",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261006.1",
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/node": "^26.6.5",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8",
+    "wrangler": "^4.0.0"
+  }
+}
